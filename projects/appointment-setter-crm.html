@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>APEXIFY Sales CRM – Elton Ruhani</title>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="../index.html" class="logo">ER</a>
+            <ul>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="project-page container">
+        <a href="../index.html#projects" class="back-link">← Back to projects</a>
+
+        <!-- 1. Title -->
+        <section class="project-intro">
+            <p class="eyebrow">Web app · VentureAgency</p>
+            <h1>APEXIFY <span class="gradient">Sales CRM</span></h1>
+            <p class="project-summary">A cold-calling command center and sales CRM that runs entirely on your own computer: no cloud, no accounts, no subscriptions. Built for appointment setters who need to call fast and never lose track of a lead.</p>
+        </section>
+
+        <!-- 2. Quick facts -->
+        <dl class="project-meta">
+            <div><dt>Role</dt><dd>Designer &amp; developer</dd></div>
+            <div><dt>Platform</dt><dd>Web, runs locally</dd></div>
+            <div><dt>Client</dt><dd>VentureAgency</dd></div>
+            <div><dt>Status</dt><dd>In progress</dd></div>
+        </dl>
+
+        <img src="../images/appointment-setter-crm.jpeg" alt="APEXIFY sales CRM cover image" class="project-hero">
+
+        <ul class="tech-tags">
+            <li>TypeScript</li>
+            <li>Node.js</li>
+            <li>Express</li>
+            <li>SQLite</li>
+            <li>React 18</li>
+            <li>Vite</li>
+            <li>TanStack Query</li>
+            <li>Tailwind CSS</li>
+            <li>Recharts</li>
+            <li>Vitest</li>
+        </ul>
+
+        <!-- 3. The problem -->
+        <section class="project-section">
+            <h2>The problem</h2>
+            <p>Appointment setters call through long lists of businesses in different countries and time zones. Every second spent clicking through a slow tool is a call not made, and most CRMs need cloud accounts and monthly subscriptions.</p>
+            <p>APEXIFY keeps the whole calling and sales workflow in one fast tool that runs on your own machine, so your data stays with you.</p>
+        </section>
+
+        <!-- 4. How it works -->
+        <section class="project-section">
+            <h2>How it works</h2>
+            <ol class="steps">
+                <li>
+                    <span class="step-number">1</span>
+                    <h3>Add zones and categories</h3>
+                    <p>Set up call zones and business categories, or import leads from CSV. Queues know each lead's local time, including daylight saving.</p>
+                </li>
+                <li>
+                    <span class="step-number">2</span>
+                    <h3>Call and log in one key</h3>
+                    <p>Work through the queue and record each outcome with a single key press, then book meetings and follow-ups.</p>
+                </li>
+                <li>
+                    <span class="step-number">3</span>
+                    <h3>View the progress</h3>
+                    <p>Live scoreboards for the current session and the day, plus reports on deals, invoices and payments.</p>
+                </li>
+            </ol>
+        </section>
+
+        <!-- 5. Screenshots: replace each placeholder <div> with an <img> when you have the screenshot -->
+        <section class="project-section">
+            <h2>Screenshots</h2>
+            <div class="gallery gallery-wide">
+                <figure>
+                    <div class="shot-placeholder landscape">Add screenshot<br><code>images/crm/queue.png</code></div>
+                    <figcaption>Time-zone-aware calling queue</figcaption>
+                </figure>
+                <figure>
+                    <div class="shot-placeholder landscape">Add screenshot<br><code>images/crm/session.png</code></div>
+                    <figcaption>Calling session with one-key outcomes and live scoreboard</figcaption>
+                </figure>
+                <figure>
+                    <div class="shot-placeholder landscape">Add screenshot<br><code>images/crm/deals.png</code></div>
+                    <figcaption>Deals, PDF invoices and payments</figcaption>
+                </figure>
+                <figure>
+                    <div class="shot-placeholder landscape">Add screenshot<br><code>images/crm/reports.png</code></div>
+                    <figcaption>Reports with charts across currencies</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 6. Features -->
+        <section class="project-section">
+            <h2>Features</h2>
+            <ul class="highlights">
+                <li><strong>One-key call outcomes</strong> so a setter can log a call and move to the next one in a second.</li>
+                <li><strong>Time-zone-aware calling queues</strong> that only show leads it's a good time to call, with daylight saving handled.</li>
+                <li><strong>Live scoreboards</strong> for the current session and the whole day.</li>
+                <li><strong>Meetings and follow-ups</strong> so no promised callback is forgotten.</li>
+                <li><strong>Full sales workflow:</strong> leads, CSV import and export, deals, PDF invoices and payments.</li>
+                <li><strong>Multi-currency tracking</strong> in EUR, USD and CHF, with consolidated reports.</li>
+                <li><strong>Automatic and manual backups</strong> of the database.</li>
+            </ul>
+        </section>
+
+        <!-- 7. Architecture -->
+        <section class="project-section">
+            <h2>How it's built</h2>
+            <ol class="pipeline">
+                <li>React app (Vite, Tailwind)</li>
+                <li>Express API with Zod validation</li>
+                <li>SQLite database on your computer</li>
+            </ol>
+            <p>A TypeScript monorepo with a <code>client</code> and a <code>server</code> workspace. The server only listens on the local machine, so the app is private by design. TanStack Query keeps the interface in sync with the API, and Recharts draws the reports.</p>
+        </section>
+
+        <!-- 8. Engineering highlights -->
+        <section class="project-section">
+            <h2>Engineering highlights</h2>
+            <ul class="highlights">
+                <li><strong>Money stored as whole cents</strong> with an explicit currency, never as decimals, so totals are always exact.</li>
+                <li><strong>Hand-written, versioned SQL migrations</strong> instead of an ORM, so every database change is clear and repeatable.</li>
+                <li><strong>Data lives outside the app folder,</strong> so updating or rebuilding the app never touches your leads, invoices or backups.</li>
+                <li><strong>Safe database setup:</strong> SQLite in WAL mode with foreign keys, transactions and the online backup API.</li>
+                <li><strong>46 automated backend tests</strong> with Vitest and Supertest, each run against a fresh temporary database.</li>
+                <li><strong>Correct time zones</strong> with Luxon, so calling queues stay right when clocks change.</li>
+            </ul>
+        </section>
+
+        <!-- 9. What I learned -->
+        <section class="project-section">
+            <h2>What I learned</h2>
+            <!-- TODO: write 2–3 sentences: what was the hardest part of designing and building APEXIFY, and how did you solve it? -->
+            <p>[The hardest part, and how you solved it.]</p>
+        </section>
+
+        <div class="project-actions">
+            <a href="../index.html#projects" class="btn btn-outline">More projects</a>
+        </div>
+    </main>
+
+    <footer class="container">
+        <p>&copy; 2026 Elton Ruhani. All rights reserved.</p>
+    </footer>
+</body>
+</html>
