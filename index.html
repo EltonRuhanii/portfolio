@@ -4,14 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <title>Elton Ruhani - iOS Developer</title>
 </head>
 
 <body>
-    <header>
-        <h1>Elton Ruhani</h1>
-        <p>iOS Developer & Learning Full Stack Developer</p>
-        <nav>
+    <header id="header">
+        <nav class="container">
+            <a href="#" class="logo">ER</a>
             <ul>
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
@@ -19,63 +20,53 @@
             </ul>
         </nav>
     </header>
+
     <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>
+        <section id="about" class="hero container">
+            <img src="images/avatar.svg" alt="Elton Ruhani" class="hero-avatar">
+            <h1>I build iOS apps<br><span class="gradient">and now the web.</span></h1>
+            <p class="description">
                 I'm an iOS developer from Prishtina. I did a 6-month iOS internship at Kin + Carta, where I worked on
                 the Burger King Kosova app, and I built an AI photo-verification habit tracker for my CS thesis. I'm now
                 learning full-stack web development with React and Node.js.
             </p>
+            <div class="hero-buttons">
+                <a href="mailto:eltonruhani02@gmail.com" class="btn btn-primary">Get in Touch</a>
+                <a href="cv.pdf" download target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download CV</a>
+            </div>
         </section>
-        <section id="projects">
-            <h2>Projects</h2>
-            <article>
-                <h3>AI Habit Verification</h3>
-                <p>Habit tracker where users prove each habit with a photo checked by AI.</p>
-                <ul>
-                    <li>Swift</li>
-                    <li>SwiftUI</li>
-                    <li>Firebase</li>
-                </ul>
-                <a href="https://github.com/EltonRuhanii/AI-Fitness-Habit-Verification-iOS" target="_blank"
-                    rel="noopener noreferrer">View on GitHub</a>
-            </article>
-            <article>
-                <h3>Movie App</h3>
-                <p>Browse, search and view film details with a beautiful UI and smooth navigation from a live API.</p>
-                <ul>
-                    <li>Swift</li>
-                    <li>UIKit</li>
-                </ul>
-            </article>
-            <article>
-                <h3>Premium Car Rental</h3>
-                <p>A luxury car rental platform with a focus on user experience. It is built with UIKit, uses dummy data
-                    to present the cars and their details.</p>
-                <ul>
-                    <li>Swift</li>
-                    <li>UIKit</li>
-                </ul>
-                <a href="https://github.com/EltonRuhanii/Premium-Car-Rental" target="_blank"
-                    rel="noopener noreferrer">View on GitHub</a>
-            </article>
-            <article>
-                <h3>High or Low</h3>
-                <p>Higher-Lower game where users guess if the next card is higher or lower than the current one. It is
-                    built with UIKit and uses a deck of cards API to fetch the cards.</p>
-                <ul>
-                    <li>Swift</li>
-                    <li>UIKit</li>
-                </ul>
-                <a href="https://github.com/EltonRuhanii/High-or-Low" target="_blank" rel="noopener noreferrer">View on
-                    GitHub</a>
-            </article>
+
+        <h2 id="projects" id="projects-heading" class="project-heading"><span class="gradient">Projects</span></h2>
+        <section class="projects container">
+            <div class="project-card">
+                <img src="images/ai-habit-verification.jpeg" alt="AI Habit Verification" class="project-image">
+                <div class="project-info">
+                    <div class="project-text">
+                        <p>CLICK HERE TO VISIT THE PROJECT</p>
+                        <h3>AI Habit Verification</h3>
+                    </div>
+                    <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="images/appointment-setter-crm.jpeg" alt="AI Habit Verification" class="project-image">
+                <div class="project-info">
+                    <div class="project-text">
+                        <p>CLICK HERE TO VISIT THE PROJECT</p>
+                        <h3>Appointment Setter CRM</h3>
+                    </div>
+                    <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+            </div>
         </section>
+
+        <h2 id="experience" id="experience-heading" class="experience-heading"><span class="gradient">Experience</span></h2>
+
         <section id="contact">
             <h2>Contact</h2>
             <p><a href="mailto:eltonruhani02@gmail.com">eltonruhani02@gmail.com</a></p>
-            <p><a href="https://www.linkedin.com/in/elton-ruhani" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+            <p><a href="https://www.linkedin.com/in/elton-ruhani" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </p>
             <p><a href="https://github.com/EltonRuhanii" target="_blank" rel="noopener noreferrer">GitHub</a></p>
         </section>
     </main>
