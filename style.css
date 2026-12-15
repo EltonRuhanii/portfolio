@@ -599,6 +599,7 @@ h1 {
   background-color: #2A2A2A;
   height: 100%;
   margin: 0 auto;
+  margin-top: 60px;
 }
 
 .contact-buttons {
@@ -621,13 +622,19 @@ h1 {
   transition: transform 0.2s;
   height: 32px;
   width: 32px;
-  object-fit: contain;
 }
 
 .contact-buttons img {
   height: 32px;
   width: 32px;
   object-fit: contain;
+}
+
+.copyright {
+  font-size: 13px;
+  color: #A0A0A0;
+  text-align: center;
+  margin-top: 20px;
 }
 
 /* Phones: stack the grids */
