@@ -569,13 +569,13 @@ h1 {
   display: flex;
   flex-direction: row;
   gap: 32px;
-  height: 60px;
   align-items: center;
+  flex-wrap: wrap;
 }
 
 .information img {
-  width: 80px;
-  height: 80px;
+  width: 56px;
+  height: 56px;
   border-radius: 50%;
   object-fit: cover;
 }
