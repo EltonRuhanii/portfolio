@@ -556,6 +556,7 @@ h1 {
   padding-bottom: 30px;
   max-width: 1000px;
   margin: 0 auto;
+  flex-wrap: wrap;
 }
 
 .experience-card {
