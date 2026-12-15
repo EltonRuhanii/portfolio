@@ -621,7 +621,6 @@ h1 {
   transition: transform 0.2s;
   height: 32px;
   width: 32px;
-  object-fit: contain;
 }
 
 .contact-buttons img {
