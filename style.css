@@ -199,10 +199,9 @@ h1 {
   color: #ffffff;
 }
 
-.experience {
+..experience {
   display: flex;
-  justify-content: center;
-  align-items: center;
+  flex-direction: column;
   gap: 30px;
   padding-top: 30px;
   padding-bottom: 30px;
@@ -215,15 +214,6 @@ h1 {
   color: #ffffff;
   text-align: center;
   text-transform: uppercase;
-}
-
-.see-more {
-  display: block;
-  text-align: center;
-  margin-top: 20px;
-  font-size: 16px;
-  color: #ffffff;
-  text-decoration: none;
 }
 
 .see-more {
@@ -545,18 +535,6 @@ h1 {
   flex-wrap: wrap;
   gap: 16px;
   margin-top: 56px;
-}
-
-.experience {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 30px;
-  padding-top: 30px;
-  padding-bottom: 30px;
-  max-width: 1000px;
-  margin: 0 auto;
-  flex-wrap: wrap;
 }
 
 .experience-card {
