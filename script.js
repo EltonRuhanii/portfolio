@@ -7,6 +7,6 @@ copyButton.addEventListener("click", function () {
   copyButton.textContent = "Copied!";
   console.log("Copied!")
   setTimeout(() => {
-    copyButton.textContent = "Copy email!"
+    copyButton.textContent = "Copy email"
   }, 1000); 
 });
