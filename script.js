@@ -1,5 +1,3 @@
-console.log("Hello from script.js")
-
 const copyButton = document.querySelector(".copy-email");
 
 copyButton.addEventListener("click", function () {
