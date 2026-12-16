@@ -617,11 +617,8 @@ h1 {
 }
 
 .copy-email {
-  padding: 12px 24px;
-  height: 45px;
   font-family: inherit;
   cursor: pointer;
-  border-radius: 99px;
 }
 
 /* Phones: stack the grids */
