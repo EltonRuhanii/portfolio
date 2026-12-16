@@ -584,6 +584,7 @@ h1 {
   display: flex;
   gap: 16px;
   padding-top: 44px;
+  align-items: center;
 
 }
 
@@ -613,6 +614,11 @@ h1 {
   color: #A0A0A0;
   text-align: center;
   margin-top: 20px;
+}
+
+.copy-email {
+  font-family: inherit;
+  cursor: pointer;
 }
 
 /* Phones: stack the grids */
