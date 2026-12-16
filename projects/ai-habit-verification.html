@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <title>Discipline: AI Habit Verification – Elton Ruhani</title>
 </head>
+
 <body>
     <header>
         <nav class="container">
@@ -26,15 +28,28 @@
         <section class="project-intro">
             <p class="eyebrow">iOS app · Bachelor thesis</p>
             <h1>Discipline <span class="gradient">AI Habit Verification</span></h1>
-            <p class="project-summary">A 90-day fitness challenge app where every workout is proven with a photo and checked by AI. Skip a day and you owe 50 push-ups, counted by the phone's camera.</p>
+            <p class="project-summary">A 90-day fitness challenge app where every workout is proven with a photo and
+                checked by AI. Skip a day and you owe 50 push-ups, counted by the phone's camera.</p>
         </section>
 
         <!-- 2. Quick facts -->
         <dl class="project-meta">
-            <div><dt>Role</dt><dd>Solo developer</dd></div>
-            <div><dt>Platform</dt><dd>iOS 17+</dd></div>
-            <div><dt>Type</dt><dd>Thesis project</dd></div>
-            <div><dt>Status</dt><dd>In progress</dd></div>
+            <div>
+                <dt>Role</dt>
+                <dd>Solo developer</dd>
+            </div>
+            <div>
+                <dt>Platform</dt>
+                <dd>iOS 17+</dd>
+            </div>
+            <div>
+                <dt>Type</dt>
+                <dd>Thesis project</dd>
+            </div>
+            <div>
+                <dt>Status</dt>
+                <dd>In progress</dd>
+            </div>
         </dl>
 
         <img src="../images/ai-habit-verification.jpeg" alt="Discipline app cover image" class="project-hero">
@@ -52,8 +67,10 @@
         <!-- 3. The idea -->
         <section class="project-section">
             <h2>The idea</h2>
-            <p>Most habit trackers trust you: you tap "done" and that's it. My thesis asks a simple question: <strong>does AI-checked proof make people stick to their habits better than self-reporting?</strong></p>
-            <p>Discipline is the app I built to test it. Each participant runs one 90-day challenge with a fixed routine of workouts, runs and two new skills practised for at least an hour a day.</p>
+            <p>Most habit trackers trust you: you tap "done" and that's it. My thesis asks a simple question:
+                <strong>does AI-checked proof make people stick to their habits better than self-reporting?</strong></p>
+            <p>Discipline is the app I built to test it. Each participant runs one 90-day challenge with a fixed routine
+                of workouts, runs and two new skills practised for at least an hour a day.</p>
         </section>
 
         <!-- 4. How it works -->
@@ -63,17 +80,20 @@
                 <li>
                     <span class="step-number">1</span>
                     <h3>Set up the challenge</h3>
-                    <p>Pick workout and run days, two skills to learn, and optional extras like reading or cold plunges.</p>
+                    <p>Pick workout and run days, two skills to learn, and optional extras like reading or cold plunges.
+                    </p>
                 </li>
                 <li>
                     <span class="step-number">2</span>
                     <h3>Prove it with a photo</h3>
-                    <p>Every activity needs a photo. AI checks it against clear criteria and answers verified, rejected or uncertain.</p>
+                    <p>Every activity needs a photo. AI checks it against clear criteria and answers verified, rejected
+                        or uncertain.</p>
                 </li>
                 <li>
                     <span class="step-number">3</span>
                     <h3>Skip? Do push-ups</h3>
-                    <p>A missed day resets the streak, unless you skip and do 50 push-ups that the camera counts on the device.</p>
+                    <p>A missed day resets the streak, unless you skip and do 50 push-ups that the camera counts on the
+                        device.</p>
                 </li>
             </ol>
         </section>
@@ -83,19 +103,26 @@
             <h2>Screenshots</h2>
             <div class="gallery">
                 <figure>
-                    <a href="../images/discipline/today.png" target="_blank" rel="noopener noreferrer"><img src="../images/discipline/today.png" alt="Discipline Today screen" loading="lazy"></a>
+                    <a href="../images/discipline/today.png" target="_blank" rel="noopener noreferrer"><img
+                            src="../images/discipline/today.png" alt="Discipline Today screen" loading="lazy"></a>
                     <figcaption>Today: day 46 of 90, what's left today and the streak</figcaption>
                 </figure>
                 <figure>
-                    <a href="../images/discipline/habits.png" target="_blank" rel="noopener noreferrer"><img src="../images/discipline/habits.png" alt="Discipline habits heatmap screen" loading="lazy"></a>
+                    <a href="../images/discipline/habits.png" target="_blank" rel="noopener noreferrer"><img
+                            src="../images/discipline/habits.png" alt="Discipline habits heatmap screen"
+                            loading="lazy"></a>
                     <figcaption>Every habit's history as a heatmap</figcaption>
                 </figure>
                 <figure>
-                    <a href="../images/discipline/timer.png" target="_blank" rel="noopener noreferrer"><img src="../images/discipline/timer.png" alt="Discipline focus timer for guitar practice" loading="lazy"></a>
+                    <a href="../images/discipline/timer.png" target="_blank" rel="noopener noreferrer"><img
+                            src="../images/discipline/timer.png" alt="Discipline focus timer for guitar practice"
+                            loading="lazy"></a>
                     <figcaption>Focus timer for time-based habits like guitar</figcaption>
                 </figure>
                 <figure>
-                    <a href="../images/discipline/widgets.png" target="_blank" rel="noopener noreferrer"><img src="../images/discipline/widgets.png" alt="Discipline Home Screen widget" loading="lazy"></a>
+                    <a href="../images/discipline/widgets.png" target="_blank" rel="noopener noreferrer"><img
+                            src="../images/discipline/widgets.png" alt="Discipline Home Screen widget"
+                            loading="lazy"></a>
                     <figcaption>Home Screen widget: what's left today and the streak</figcaption>
                 </figure>
             </div>
@@ -111,9 +138,12 @@
                 <li>Cloud Function sends it to Claude with the criteria</li>
                 <li>Fixed rules turn the answers into a result</li>
             </ol>
-            <p>The AI never decides the result by itself. It only answers yes or no to each criterion with a confidence score. A fixed policy, written in both Swift and TypeScript and tested with the same test cases, makes the final call. If the AI isn't confident enough, the result is "uncertain" instead of a guess.</p>
+            <p>The AI never decides the result by itself. It only answers yes or no to each criterion with a confidence
+                score. A fixed policy, written in both Swift and TypeScript and tested with the same test cases, makes
+                the final call. If the AI isn't confident enough, the result is "uncertain" instead of a guess.</p>
             <figure class="wide-figure">
-                <img src="../images/discipline/architecture.svg" alt="Discipline system architecture: the iOS app, the Firebase backend and the Claude vision model">
+                <img src="../images/discipline/architecture.svg"
+                    alt="Discipline system architecture: the iOS app, the Firebase backend and the Claude vision model">
                 <figcaption>System architecture: iOS app, Firebase and the AI service</figcaption>
             </figure>
         </section>
@@ -122,9 +152,12 @@
         <section class="project-section">
             <h2>Engineering highlights</h2>
             <ul class="highlights">
-                <li><strong>The app can't cheat the server.</strong> Firebase security rules make sure only the server can mark a photo as verified or a skip as resolved.</li>
-                <li><strong>Privacy first.</strong> Photos are private, GPS data is stripped, and the AI API key never reaches the phone.</li>
-                <li><strong>151 unit tests</strong> on the core logic (streaks, push-up counting, verification policy), plus UI tests and CI on GitHub Actions.</li>
+                <li><strong>The app can't cheat the server.</strong> Firebase security rules make sure only the server
+                    can mark a photo as verified or a skip as resolved.</li>
+                <li><strong>Privacy first.</strong> Photos are private, GPS data is stripped, and the AI API key never
+                    reaches the phone.</li>
+                <li><strong>151 unit tests</strong> on the core logic (streaks, push-up counting, verification policy),
+                    plus UI tests and CI on GitHub Actions.</li>
                 <li><strong>On-device computer vision</strong> with Apple Vision: no video is recorded or uploaded.</li>
                 <li><strong>Demo mode</strong> runs the whole app without a server, for testing and presentations.</li>
             </ul>
@@ -133,12 +166,16 @@
         <!-- 8. What I learned -->
         <section class="project-section">
             <h2>What I learned</h2>
-            <p><strong>Real users break your assumptions.</strong> The first push-up counter used a side view of the whole body. It worked in tests but was hard to set up in real life, so I added a second mode where the phone lies under your face and counts reps from how close your face gets.</p>
-            <p><strong>Failures should be visible.</strong> When the AI times out or refuses, the app records the error and lets the user retry, instead of hiding it or guessing a result.</p>
+            <p><strong>Real users break your assumptions.</strong> The first push-up counter used a side view of the
+                whole body. It worked in tests but was hard to set up in real life, so I added a second mode where the
+                phone lies under your face and counts reps from how close your face gets.</p>
+            <p><strong>Failures should be visible.</strong> When the AI times out or refuses, the app records the error
+                and lets the user retry, instead of hiding it or guessing a result.</p>
         </section>
 
         <div class="project-actions">
-            <a href="https://github.com/EltonRuhanii/AI-Fitness-Habit-Verification-iOS" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View code on GitHub</a>
+            <a href="https://github.com/EltonRuhanii/AI-Fitness-Habit-Verification-iOS" target="_blank"
+                rel="noopener noreferrer" class="btn btn-primary">View code on GitHub</a>
             <a href="../index.html#projects" class="btn btn-outline">More projects</a>
         </div>
     </main>
@@ -154,9 +191,12 @@
                         src="../images/linkedin.png" alt="LinkedIn"></a>
                 <a href="https://github.com/EltonRuhanii" target="_blank" rel="noopener noreferrer"><img
                         src="../images/github.png" alt="GitHub"></a>
+                <button class="copy-email">Copy email</button>
             </div>
             <p class="copyright">&copy; 2026 Elton Ruhani. All rights reserved.</p>
         </div>
     </footer>
+    <script src="../script.js"></script>
 </body>
+
 </html>
