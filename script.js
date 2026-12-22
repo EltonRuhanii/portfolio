@@ -7,3 +7,7 @@ copyButton.addEventListener("click", function () {
     copyButton.textContent = "Copy email"
   }, 1000); 
 });
+
+const currentYear = new Date().getFullYear()
+const yearSpan = document.querySelector(".year")
+yearSpan.textContent = currentYear
