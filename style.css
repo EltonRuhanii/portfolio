@@ -1,134 +1,134 @@
 .container {
-    max-width: 720px;
-    margin: 0 auto;
-    padding-left: 24px;
-    padding-right: 24px;
+  max-width: 720px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
 }
 
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-    margin: 0;
-    background-color: #141414;
-    color: #FFFFFF;
-    font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #141414;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
 }
 
 header {
-    background-color: #1C1C1C;
+  background-color: #1C1C1C;
 }
 
 nav {
-    display: flex;
-    justify-content: space-between;
-    /* logo left, links right */
-    align-items: center;
-    padding-top: 20px;
-    padding-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  /* logo left, links right */
+  align-items: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
 }
 
 .logo {
-    font-weight: 700;
-    font-size: 20px;
-    color: #FFFFFF;
-    text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+  color: #FFFFFF;
+  text-decoration: none;
 }
 
 .description {
-    font-size: 16px;
-    line-height: 1.5;
-    max-width: 600px;
-    margin: 0 auto;
-    color: #c5c5c5;
+  font-size: 16px;
+  line-height: 1.5;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #c5c5c5;
 }
 
 nav ul {
-    display: flex;
-    gap: 40px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
 nav a {
-    color: #FFFFFF;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 500;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
 }
 
 nav a:hover {
-    color: #A0A0A0;
+  color: #A0A0A0;
 }
 
 .hero-avatar {
-    width: 168px;
-    height: 168px;
+  width: 168px;
+  height: 168px;
 }
 
 .hero {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 24px;
-    padding-top: 30px;
-    padding-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 24px;
+  padding-top: 30px;
+  padding-bottom: 30px;
 }
 
 .hero-buttons {
-    display: flex;
-    gap: 16px;
-    padding-top: 44px;
+  display: flex;
+  gap: 16px;
+  padding-top: 44px;
 }
 
 .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    line-height: 1;
-    padding: 12px 24px;
-    border-radius: 999px;
-    font-weight: 500;
-    font-size: 16px;
-    text-decoration: none;
-    transition: transform 0.2s;
-    white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-weight: 500;
+  font-size: 16px;
+  text-decoration: none;
+  transition: transform 0.2s;
+  white-space: nowrap;
 }
 
 .btn:hover {
-    transform: translateY(-2px);
+  transform: translateY(-2px);
 }
 
 .btn-primary {
-    background-color: #FFFFFF;
-    color: #141414;
-    border: 2px solid #FFFFFF;
+  background-color: #FFFFFF;
+  color: #141414;
+  border: 2px solid #FFFFFF;
 }
 
 .btn-outline {
-    border: 2px solid transparent;
-    align-items: center;
-    color: #FFFFFF;
-    background:
-        linear-gradient(#141414, #141414) padding-box,
-        linear-gradient(90deg, #F97316, #EC4899, #A855F7) border-box;
+  border: 2px solid transparent;
+  align-items: center;
+  color: #FFFFFF;
+  background:
+    linear-gradient(#141414, #141414) padding-box,
+    linear-gradient(90deg, #F97316, #EC4899, #A855F7) border-box;
 }
 
 h1 {
-    font-size: 44px;
-    font-weight: 700;
-    line-height: 1.2;
-    margin: 0;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
 }
 
 .gradient {
-    background: linear-gradient(90deg, #F97316, #EC4899, #A855F7);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+  background: linear-gradient(90deg, #F97316, #EC4899, #A855F7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .projects {
@@ -219,7 +219,7 @@ h1 {
 .see-more {
   display: block;
   text-align: center;
-  width: fit-content;   
+  width: fit-content;
   margin: 20px auto 0;
   font-size: 16px;
   color: #ffffff;
@@ -233,7 +233,7 @@ h1 {
 
 .project-card {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
-  text-decoration: none; 
+  text-decoration: none;
   color: inherit;
 }
 
@@ -540,7 +540,7 @@ h1 {
 .experience-card {
   display: flex;
   flex-direction: column;
-  border-radius: 8px; 
+  border-radius: 8px;
   padding: 20px;
 }
 
@@ -621,8 +621,28 @@ h1 {
   cursor: pointer;
 }
 
+.new-year-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+  padding: 32px 48px;
+  border-radius: 24px;
+  border: 2px solid transparent;
+  background:
+    linear-gradient(#141414, #141414) padding-box,
+    linear-gradient(90deg, #F97316, #EC4899, #A855F7) border-box;
+  color: #FFFFFF;
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+}
+
 /* Phones: stack the grids */
 @media (max-width: 640px) {
+
   .project-meta,
   .gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -672,4 +692,3 @@ h1 {
     margin-left: 0;
   }
 }
-
