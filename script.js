@@ -2,6 +2,9 @@ const copyButton = document.querySelector(".copy-email");
 const today = new Date();
 const month = today.getMonth();
 const day = today.getDate();
+const isHomepage = document.querySelector(".hero");
+const storageKey = "newYear" + today.getFullYear();
+const alreadySeen = localStorage.getItem(storageKey);
 
 copyButton.addEventListener("click", function () {
   navigator.clipboard.writeText("eltonruhani02@gmail.com");
@@ -11,7 +14,8 @@ copyButton.addEventListener("click", function () {
   }, 1000);
 });
 
-if (month === 0 && day <= 10) {
+if (isHomepage && !alreadySeen && month === 0 && day <= 10) {
+  localStorage.setItem(storageKey, "yes");
   const end = Date.now() + 5000; // run for 5 seconds
   const fireworks = setInterval(function () {
     if (Date.now() > end) {
