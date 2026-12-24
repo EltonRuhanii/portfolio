@@ -1,7 +1,7 @@
 const copyButton = document.querySelector(".copy-email");
 const today = new Date();
 const month = today.getMonth();
-const day = today.getDay();
+const day = today.getDate();
 
 copyButton.addEventListener("click", function () {
   navigator.clipboard.writeText("eltonruhani02@gmail.com");
