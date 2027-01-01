@@ -728,8 +728,8 @@ h1 {
     margin-left: 0;
   }
 
-    nav {
-    flex-wrap: wrap;          /* lets the menu drop to its own line */
+  nav {
+    flex-wrap: wrap;         
   }
 
   .menu-toggle {
@@ -745,7 +745,7 @@ h1 {
     flex-direction: column;
     align-items: center;
     gap: 20px;
-    width: 100%;              /* full width under the logo + ☰ */
+    width: 100%;              
     padding-top: 20px;
   }
 }
