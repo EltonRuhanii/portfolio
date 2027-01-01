@@ -42,3 +42,19 @@ if (isHomepage && !alreadySeen && month === 0 && day <= 10) {
 const currentYear = new Date().getFullYear()
 const yearSpan = document.querySelector(".year")
 yearSpan.textContent = currentYear
+
+const skills = ["Swift", "SwiftUI", "HTML", "CSS", "JavaScript", "Git"];
+const skillsList = document.querySelector(".skills");
+
+function createSkill(name) {
+  const item = document.createElement("li");
+  item.classList.add("skill");
+  item.textContent = name;
+  return item;
+}
+
+if (skillsList) {
+  for (const skill of skills) {
+    skillsList.append(createSkill(skill));
+  }
+}

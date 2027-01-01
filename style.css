@@ -643,6 +643,25 @@ h1 {
   white-space: nowrap;
 }
 
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+}
+
+.skill {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background:
+    linear-gradient(#141414, #141414) padding-box,
+    linear-gradient(90deg, #F97316, #EC4899, #A855F7) border-box;
+  font-size: 14px;
+}
+
 /* Phones: stack the grids */
 @media (max-width: 640px) {
   .new-year-popup {
